@@ -22,6 +22,11 @@ const roadmapData = {
     Intermediate: ["Docker", "Kubernetes", "CI/CD"],
     Advanced: ["AWS", "Terraform", "Monitoring & Scaling"],
   },
+  Blockchain: {
+    Beginner: ["Blockchain Basics", "Cryptography Fundamentals", "Bitcoin & Ethereum"],
+    Intermediate: ["Smart Contracts", "Solidity", "Web3.js", "Truffle / Hardhat"],
+    Advanced: ["DeFi Protocols", "Layer 2 Scaling", "Security Audits", "Consensus Algorithms"],
+  },
   DSA: {
     Beginner: ["Arrays", "Strings", "Time Complexity", "Basic Recursion"],
     Intermediate: [
@@ -50,6 +55,7 @@ const getIconForTopic = (topic) => {
   if (lower.includes("python") || lower.includes("math") || lower.includes("pandas") || lower.includes("machine learning") || lower.includes("neural") || lower.includes("transformers")) return "🤖";
   if (lower.includes("cybersecurity") || lower.includes("hacking") || lower.includes("security") || lower.includes("malware") || lower.includes("owasp")) return "🛡️";
   if (lower.includes("arrays") || lower.includes("strings") || lower.includes("linked lists") || lower.includes("trees") || lower.includes("graphs")) return "🌲";
+  if (lower.includes("blockchain") || lower.includes("crypto") || lower.includes("bitcoin") || lower.includes("ethereum") || lower.includes("smart contract") || lower.includes("solidity") || lower.includes("web3") || lower.includes("defi")) return "⛓️";
   if (lower.includes("git") || lower.includes("linux") || lower.includes("system") || lower.includes("networking")) return "⚙️";
   return "🎯";
 };
